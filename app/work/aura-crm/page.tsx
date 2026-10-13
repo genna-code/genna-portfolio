@@ -1,4 +1,9 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Aura CRM Case Study",
+};
 
 export default function AuraCaseStudy() {
   return (
@@ -138,10 +143,23 @@ export default function AuraCaseStudy() {
               operational decision making.
             </p>
 
-            <p className="mt-5 text-sm text-black/45">
-              Quantitative impact metrics will be added where historical data
-              can be validated.
-            </p>
+            <ul className="mt-6 space-y-3 text-lg leading-8 text-black/65">
+              <li>
+                Automated online member onboarding so new customers anywhere
+                in Canada could order the same day they signed up, compared
+                with the week or more competitors took to process
+                applications manually.
+              </li>
+              <li>
+                Scaled onboarding to handle 20 to 400 new member applications
+                a day.
+              </li>
+              <li>
+                Ran a Salesforce environment holding 10,000+ customer records,
+                used daily by 15 staff across HR, client acquisition, mail
+                order and customer service.
+              </li>
+            </ul>
           </div>
         </section>
 

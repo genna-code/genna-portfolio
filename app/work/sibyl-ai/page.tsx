@@ -1,4 +1,9 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Sibyl AI Case Study",
+};
 
 export default function SibylCaseStudy() {
   return (
@@ -102,9 +107,12 @@ export default function SibylCaseStudy() {
             <div className="grid gap-4 border-t border-black/10 pt-10 md:grid-cols-[1fr_2fr]">
               <h3 className="text-lg font-semibold">04 / Product & Deployment</h3>
               <p className="leading-7 text-black/65">
-                Integrated the conversational engine into a Next.js web
-                application with Supabase-backed services, access controls,
-                subscription flows, and deployment through Vercel.
+                Integrated the conversational engine, running on the OpenAI
+                and Grok (xAI) APIs, into a Next.js web application with
+                Supabase-backed services, access controls, subscription
+                flows and deployment through Vercel. Added an optional NFT
+                membership that users can buy with a crypto wallet, built
+                with Remix and thirdweb.
               </p>
             </div>
           </div>
@@ -117,10 +125,6 @@ export default function SibylCaseStudy() {
               Delivered a live conversational AI product with integrated
               memory, safety, and subscription architecture. The system
               continues to evolve through testing and user feedback.
-            </p>
-            <p className="mt-5 text-sm text-black/45">
-              Quantitative beta and engagement metrics will be added once
-              validated.
             </p>
           </div>
         </section>
