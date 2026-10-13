@@ -118,6 +118,28 @@ export default function Home() {
                 →
               </span>
             </a>
+
+            <a
+              href="/work/agentic-ai"
+              className="group grid gap-3 py-8 md:grid-cols-[1fr_2fr_auto] md:items-center"
+            >
+              <span className="text-sm text-black/50">04</span>
+
+              <div>
+                <h2 className="text-3xl font-medium">
+                  Agentic AI / Production Systems
+                </h2>
+
+                <p className="mt-2 text-black/55">
+                  Agent orchestration, automated evaluation, performance
+                  feedback and human-controlled iteration.
+                </p>
+              </div>
+
+              <span className="text-2xl transition-transform group-hover:translate-x-1">
+                →
+              </span>
+            </a>
           </div>
         </section>
 
@@ -228,10 +250,17 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
             <a
+              href="mailto:genna@torussolutions.io"
+              className="bg-black px-7 py-4 text-sm font-semibold text-white transition hover:opacity-80"
+            >
+              Email Me
+            </a>
+
+            <a
               href="https://torussolutions.io/"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-black px-7 py-4 text-sm font-semibold text-white transition hover:opacity-80"
+              className="border border-black px-7 py-4 text-sm font-semibold transition hover:bg-black hover:text-white"
             >
               Torus Solutions ↗
             </a>

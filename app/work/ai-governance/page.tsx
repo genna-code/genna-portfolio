@@ -1,4 +1,9 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "AI Governance & Orchestration Case Study",
+};
 
 export default function GovernanceCaseStudy() {
   return (
