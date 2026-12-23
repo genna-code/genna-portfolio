@@ -108,11 +108,12 @@ export default function SibylCaseStudy() {
               <h3 className="text-lg font-semibold">04 / Product & Deployment</h3>
               <p className="leading-7 text-black/65">
                 Integrated the conversational engine, running on the OpenAI
-                and Grok (xAI) APIs, into a Next.js web application with
-                Supabase-backed services, access controls, subscription
-                flows and deployment through Vercel. Added an optional NFT
-                membership that users can buy with a crypto wallet, built
-                with Remix and thirdweb.
+                and Grok (xAI) APIs, into a Next.js web application deployed
+                through Vercel, with subscription billing through Gumroad and
+                a Supabase backend for access grants, usage metering and shop
+                analytics. Member conversations and what Sibyl learns are kept
+                in the member&apos;s own browser, and members can unlock access
+                with a digital key.
               </p>
             </div>
           </div>
